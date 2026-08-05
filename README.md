@@ -1,6 +1,19 @@
-# siamese-neural-network--application-faceid--
+<img width="720" height="372" alt="image" src="https://github.com/user-attachments/assets/8790cbce-615a-4269-a158-5b3b2659006d" /># siamese-neural-network--application-faceid--
 Facial recognition using Siamese Neural Network
 A Face Recognition Siamese Network implemented using Keras. Siamese Network is used for one shot learning which do not require extensive training samples for image recognition.
+
+
+
+visualize for model 
+<img width="720" height="372" alt="image" src="https://github.com/user-attachments/assets/eafdb392-6d70-407f-b449-67201ecc1459" />
+
+
+
+
+
+
+
+
 
 Steps involved in the process
 1. Setup tensorflow and keras for the deep learning
